@@ -1,0 +1,2609 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="methods" attr.type="string"/>
+<key id="d3" for="edge" attr.name="confidence" attr.type="double"/>
+<key id="d2" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d1" for="node" attr.name="bipartite" attr.type="long"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="microbe_Firmicutes">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Bacteroidetes">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Proteobacteria">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Actinobacteria">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Fusobacteria">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Others">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="microbe_Verrucomicrobia">
+  <data key="d0">microbe</data>
+  <data key="d1">0</data>
+</node>
+<node id="IL17F">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="FASL">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="TGFA">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MIP1A">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="SDF1A">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL27">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="LIF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL1B">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL2">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL4">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL5">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IP10">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL6">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL7">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL8">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL10">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IFNB">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="EOTAXIN">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL12P70">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL13">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL17A">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL31">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL1RA">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="SCF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="RANTES">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IFNG">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="GMCSF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="TNFA">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="HGF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MIP1B">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IFNA">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="TGFB">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MCP1">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL9">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="VEGFD">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="TNFB">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="NGF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="EGF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="BDNF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="TRAIL">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="GCSF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="GROA">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL1A">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL23">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL12P40">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL15">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL18">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MCSF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MCP3">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="MIG">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="RESISTIN">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL21">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="ICAM1">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="VCAM1">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="FGFB">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="IL22">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="PDGFBB">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="VEGF">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="LEPTIN">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="PAI1">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="CD40L">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="ENA78">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="CHEX1">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="CHEX2">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="CHEX3">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<node id="CHEX4">
+  <data key="d0">cytokine</data>
+  <data key="d1">1</data>
+</node>
+<edge source="microbe_Firmicutes" target="ENA78">
+  <data key="d2">3.550344437746676</data>
+  <data key="d3">3.550344437746676</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="PAI1">
+  <data key="d2">3.550337018157193</data>
+  <data key="d3">3.550337018157193</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="CHEX1">
+  <data key="d2">3.5502449578403423</data>
+  <data key="d3">3.5502449578403423</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="VEGF">
+  <data key="d2">3.5485279373247085</data>
+  <data key="d3">3.5485279373247085</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="VCAM1">
+  <data key="d2">3.5479782800186204</data>
+  <data key="d3">3.5479782800186204</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="LEPTIN">
+  <data key="d2">3.538465702760653</data>
+  <data key="d3">3.538465702760653</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="ICAM1">
+  <data key="d2">3.5383564672392427</data>
+  <data key="d3">3.5383564672392427</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="RESISTIN">
+  <data key="d2">3.538225884358448</data>
+  <data key="d3">3.538225884358448</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="BDNF">
+  <data key="d2">3.5320472244540233</data>
+  <data key="d3">3.5320472244540233</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="EGF">
+  <data key="d2">3.531752717351395</data>
+  <data key="d3">3.531752717351395</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="CD40L">
+  <data key="d2">3.5277160935324425</data>
+  <data key="d3">3.5277160935324425</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MCP1">
+  <data key="d2">3.5258384497973907</data>
+  <data key="d3">3.5258384497973907</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="CHEX2">
+  <data key="d2">3.5222885643819613</data>
+  <data key="d3">3.5222885643819613</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="CHEX3">
+  <data key="d2">3.51578410084628</data>
+  <data key="d3">3.51578410084628</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="RANTES">
+  <data key="d2">3.512340390762454</data>
+  <data key="d3">3.512340390762454</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="EOTAXIN">
+  <data key="d2">3.507001276083558</data>
+  <data key="d3">3.507001276083558</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL12P40">
+  <data key="d2">3.5027988099293195</data>
+  <data key="d3">3.5027988099293195</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="PDGFBB">
+  <data key="d2">3.500712007180485</data>
+  <data key="d3">3.500712007180485</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="SDF1A">
+  <data key="d2">3.489251323380673</data>
+  <data key="d3">3.489251323380673</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL1A">
+  <data key="d2">3.4829951307471947</data>
+  <data key="d3">3.4829951307471947</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MIP1B">
+  <data key="d2">3.481247628380949</data>
+  <data key="d3">3.481247628380949</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IP10">
+  <data key="d2">3.4755291003983366</data>
+  <data key="d3">3.4755291003983366</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL18">
+  <data key="d2">3.474968836551257</data>
+  <data key="d3">3.474968836551257</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="VEGFD">
+  <data key="d2">3.46615971765395</data>
+  <data key="d3">3.46615971765395</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="HGF">
+  <data key="d2">3.4596126390802904</data>
+  <data key="d3">3.4596126390802904</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL7">
+  <data key="d2">3.448913427816764</data>
+  <data key="d3">3.448913427816764</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL17F">
+  <data key="d2">3.447585549240994</data>
+  <data key="d3">3.447585549240994</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL17A">
+  <data key="d2">3.437337377898303</data>
+  <data key="d3">3.437337377898303</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL22">
+  <data key="d2">3.4325249888089044</data>
+  <data key="d3">3.4325249888089044</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IFNA">
+  <data key="d2">3.431185194826099</data>
+  <data key="d3">3.431185194826099</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="TNFA">
+  <data key="d2">3.4171679289024253</data>
+  <data key="d3">3.4171679289024253</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="SCF">
+  <data key="d2">3.4141629547593015</data>
+  <data key="d3">3.4141629547593015</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="TRAIL">
+  <data key="d2">3.410514226474219</data>
+  <data key="d3">3.410514226474219</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MCSF">
+  <data key="d2">3.40979409092527</data>
+  <data key="d3">3.40979409092527</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MIG">
+  <data key="d2">3.4072483560502556</data>
+  <data key="d3">3.4072483560502556</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL8">
+  <data key="d2">3.395820616887768</data>
+  <data key="d3">3.395820616887768</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IFNB">
+  <data key="d2">3.3943912084139622</data>
+  <data key="d3">3.3943912084139622</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL10">
+  <data key="d2">3.3685174162965525</data>
+  <data key="d3">3.3685174162965525</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL23">
+  <data key="d2">3.359223924784088</data>
+  <data key="d3">3.359223924784088</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="FGFB">
+  <data key="d2">3.3564896475350476</data>
+  <data key="d3">3.3564896475350476</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL5">
+  <data key="d2">3.355504183419691</data>
+  <data key="d3">3.355504183419691</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="GCSF">
+  <data key="d2">3.3294478816468147</data>
+  <data key="d3">3.3294478816468147</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="TNFB">
+  <data key="d2">3.322687499428511</data>
+  <data key="d3">3.322687499428511</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MIP1A">
+  <data key="d2">3.320007226068336</data>
+  <data key="d3">3.320007226068336</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="TGFB">
+  <data key="d2">3.299964354737733</data>
+  <data key="d3">3.299964354737733</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL4">
+  <data key="d2">3.295213982623465</data>
+  <data key="d3">3.295213982623465</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="GMCSF">
+  <data key="d2">3.2930795362332743</data>
+  <data key="d3">3.2930795362332743</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IFNG">
+  <data key="d2">3.287587333947207</data>
+  <data key="d3">3.287587333947207</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="GROA">
+  <data key="d2">3.2831489195480543</data>
+  <data key="d3">3.2831489195480543</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL27">
+  <data key="d2">3.2672879508447443</data>
+  <data key="d3">3.2672879508447443</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL21">
+  <data key="d2">3.258998453749423</data>
+  <data key="d3">3.258998453749423</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="TGFA">
+  <data key="d2">3.249991357460126</data>
+  <data key="d3">3.249991357460126</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL6">
+  <data key="d2">3.248764494678066</data>
+  <data key="d3">3.248764494678066</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="MCP3">
+  <data key="d2">3.2393815962450105</data>
+  <data key="d3">3.2393815962450105</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL12P70">
+  <data key="d2">3.2370410168837456</data>
+  <data key="d3">3.2370410168837456</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL13">
+  <data key="d2">3.2350930232187993</data>
+  <data key="d3">3.2350930232187993</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL2">
+  <data key="d2">3.231499206710806</data>
+  <data key="d3">3.231499206710806</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL9">
+  <data key="d2">3.231018129817251</data>
+  <data key="d3">3.231018129817251</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="LIF">
+  <data key="d2">3.221713207984635</data>
+  <data key="d3">3.221713207984635</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL15">
+  <data key="d2">3.215763125019918</data>
+  <data key="d3">3.215763125019918</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="NGF">
+  <data key="d2">3.208190881961394</data>
+  <data key="d3">3.208190881961394</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="FASL">
+  <data key="d2">3.175796163004107</data>
+  <data key="d3">3.175796163004107</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL1RA">
+  <data key="d2">3.100045573226608</data>
+  <data key="d3">3.100045573226608</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL1B">
+  <data key="d2">3.0333122266832087</data>
+  <data key="d3">3.0333122266832087</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="IL31">
+  <data key="d2">2.946772255751867</data>
+  <data key="d3">2.946772255751867</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Firmicutes" target="CHEX4">
+  <data key="d2">2.9411832759396095</data>
+  <data key="d3">2.9411832759396095</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="LEPTIN">
+  <data key="d2">3.544229043426096</data>
+  <data key="d3">3.544229043426096</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="BDNF">
+  <data key="d2">3.541596898099559</data>
+  <data key="d3">3.541596898099559</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="PAI1">
+  <data key="d2">3.5410979734049155</data>
+  <data key="d3">3.5410979734049155</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="ENA78">
+  <data key="d2">3.5398915241940565</data>
+  <data key="d3">3.5398915241940565</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="RESISTIN">
+  <data key="d2">3.5240865691902608</data>
+  <data key="d3">3.5240865691902608</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="CHEX1">
+  <data key="d2">3.5207660254149173</data>
+  <data key="d3">3.5207660254149173</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="ICAM1">
+  <data key="d2">3.5187624041635286</data>
+  <data key="d3">3.5187624041635286</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="VCAM1">
+  <data key="d2">3.5181221603170023</data>
+  <data key="d3">3.5181221603170023</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="CHEX2">
+  <data key="d2">3.5080775691473653</data>
+  <data key="d3">3.5080775691473653</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="RANTES">
+  <data key="d2">3.507299090675879</data>
+  <data key="d3">3.507299090675879</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL12P40">
+  <data key="d2">3.503339692006336</data>
+  <data key="d3">3.503339692006336</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="EGF">
+  <data key="d2">3.5013710362104087</data>
+  <data key="d3">3.5013710362104087</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="VEGF">
+  <data key="d2">3.4933075898421</data>
+  <data key="d3">3.4933075898421</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="CD40L">
+  <data key="d2">3.4839125727334443</data>
+  <data key="d3">3.4839125727334443</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="CHEX3">
+  <data key="d2">3.478555881010265</data>
+  <data key="d3">3.478555881010265</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="PDGFBB">
+  <data key="d2">3.476200945850736</data>
+  <data key="d3">3.476200945850736</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL17F">
+  <data key="d2">3.4684781525554085</data>
+  <data key="d3">3.4684781525554085</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL18">
+  <data key="d2">3.4674839520681284</data>
+  <data key="d3">3.4674839520681284</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MIP1B">
+  <data key="d2">3.464348361272184</data>
+  <data key="d3">3.464348361272184</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MCP1">
+  <data key="d2">3.461506430330563</data>
+  <data key="d3">3.461506430330563</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="SDF1A">
+  <data key="d2">3.45578350558724</data>
+  <data key="d3">3.45578350558724</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL1A">
+  <data key="d2">3.453246319016153</data>
+  <data key="d3">3.453246319016153</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IP10">
+  <data key="d2">3.4499001327108907</data>
+  <data key="d3">3.4499001327108907</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="EOTAXIN">
+  <data key="d2">3.4443805262387395</data>
+  <data key="d3">3.4443805262387395</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="HGF">
+  <data key="d2">3.441060552487947</data>
+  <data key="d3">3.441060552487947</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL7">
+  <data key="d2">3.4393216982616472</data>
+  <data key="d3">3.4393216982616472</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="TNFA">
+  <data key="d2">3.43759343042536</data>
+  <data key="d3">3.43759343042536</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL22">
+  <data key="d2">3.427519776107366</data>
+  <data key="d3">3.427519776107366</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IFNA">
+  <data key="d2">3.42545698351913</data>
+  <data key="d3">3.42545698351913</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="VEGFD">
+  <data key="d2">3.4062408799424597</data>
+  <data key="d3">3.4062408799424597</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="SCF">
+  <data key="d2">3.4006148502420217</data>
+  <data key="d3">3.4006148502420217</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL17A">
+  <data key="d2">3.392702873753096</data>
+  <data key="d3">3.392702873753096</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="TRAIL">
+  <data key="d2">3.39135390343623</data>
+  <data key="d3">3.39135390343623</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MIG">
+  <data key="d2">3.388026122125889</data>
+  <data key="d3">3.388026122125889</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL8">
+  <data key="d2">3.3631052281427243</data>
+  <data key="d3">3.3631052281427243</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IFNB">
+  <data key="d2">3.357340981823041</data>
+  <data key="d3">3.357340981823041</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL10">
+  <data key="d2">3.354049767611511</data>
+  <data key="d3">3.354049767611511</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL23">
+  <data key="d2">3.347859540110078</data>
+  <data key="d3">3.347859540110078</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MCSF">
+  <data key="d2">3.3446137730435224</data>
+  <data key="d3">3.3446137730435224</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="FGFB">
+  <data key="d2">3.332691627357111</data>
+  <data key="d3">3.332691627357111</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MIP1A">
+  <data key="d2">3.316839195554759</data>
+  <data key="d3">3.316839195554759</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL5">
+  <data key="d2">3.3011115016486645</data>
+  <data key="d3">3.3011115016486645</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL4">
+  <data key="d2">3.2900537376828094</data>
+  <data key="d3">3.2900537376828094</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="TGFB">
+  <data key="d2">3.2743559936134896</data>
+  <data key="d3">3.2743559936134896</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="GCSF">
+  <data key="d2">3.2670164881799435</data>
+  <data key="d3">3.2670164881799435</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="GMCSF">
+  <data key="d2">3.265452512585959</data>
+  <data key="d3">3.265452512585959</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IFNG">
+  <data key="d2">3.259984675084154</data>
+  <data key="d3">3.259984675084154</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="TNFB">
+  <data key="d2">3.257818598263021</data>
+  <data key="d3">3.257818598263021</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="GROA">
+  <data key="d2">3.2493701562611976</data>
+  <data key="d3">3.2493701562611976</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL2">
+  <data key="d2">3.2262609301597793</data>
+  <data key="d3">3.2262609301597793</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL15">
+  <data key="d2">3.2211051710956715</data>
+  <data key="d3">3.2211051710956715</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="MCP3">
+  <data key="d2">3.2190048177595196</data>
+  <data key="d3">3.2190048177595196</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL21">
+  <data key="d2">3.211293093159828</data>
+  <data key="d3">3.211293093159828</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL27">
+  <data key="d2">3.2065063249197845</data>
+  <data key="d3">3.2065063249197845</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL12P70">
+  <data key="d2">3.193942345566177</data>
+  <data key="d3">3.193942345566177</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="TGFA">
+  <data key="d2">3.191399882651246</data>
+  <data key="d3">3.191399882651246</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="NGF">
+  <data key="d2">3.189810224439319</data>
+  <data key="d3">3.189810224439319</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL6">
+  <data key="d2">3.1835784690253597</data>
+  <data key="d3">3.1835784690253597</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL9">
+  <data key="d2">3.1835159288593617</data>
+  <data key="d3">3.1835159288593617</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="LIF">
+  <data key="d2">3.1779653189163257</data>
+  <data key="d3">3.1779653189163257</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL13">
+  <data key="d2">3.1485612494500312</data>
+  <data key="d3">3.1485612494500312</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="FASL">
+  <data key="d2">3.1366333736422733</data>
+  <data key="d3">3.1366333736422733</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL1RA">
+  <data key="d2">3.0798528137382744</data>
+  <data key="d3">3.0798528137382744</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL1B">
+  <data key="d2">2.9976746002096144</data>
+  <data key="d3">2.9976746002096144</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="IL31">
+  <data key="d2">2.8972452121314243</data>
+  <data key="d3">2.8972452121314243</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Bacteroidetes" target="CHEX4">
+  <data key="d2">2.8965133397726808</data>
+  <data key="d3">2.8965133397726808</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="VEGF">
+  <data key="d2">3.546805559839868</data>
+  <data key="d3">3.546805559839868</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="BDNF">
+  <data key="d2">3.5391784061798877</data>
+  <data key="d3">3.5391784061798877</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="VCAM1">
+  <data key="d2">3.5374029885207587</data>
+  <data key="d3">3.5374029885207587</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="CHEX2">
+  <data key="d2">3.5305131741762086</data>
+  <data key="d3">3.5305131741762086</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="RANTES">
+  <data key="d2">3.5299057500345072</data>
+  <data key="d3">3.5299057500345072</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="PAI1">
+  <data key="d2">3.5216791700872365</data>
+  <data key="d3">3.5216791700872365</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="ICAM1">
+  <data key="d2">3.5166650397735104</data>
+  <data key="d3">3.5166650397735104</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="ENA78">
+  <data key="d2">3.516577430716234</data>
+  <data key="d3">3.516577430716234</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="EGF">
+  <data key="d2">3.5124164489480574</data>
+  <data key="d3">3.5124164489480574</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="CHEX1">
+  <data key="d2">3.5093570422730123</data>
+  <data key="d3">3.5093570422730123</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="CHEX3">
+  <data key="d2">3.502635598232166</data>
+  <data key="d3">3.502635598232166</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MCP1">
+  <data key="d2">3.5022186189838753</data>
+  <data key="d3">3.5022186189838753</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="PDGFBB">
+  <data key="d2">3.5007521456434736</data>
+  <data key="d3">3.5007521456434736</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="RESISTIN">
+  <data key="d2">3.4934682807527033</data>
+  <data key="d3">3.4934682807527033</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="LEPTIN">
+  <data key="d2">3.4871194613568504</data>
+  <data key="d3">3.4871194613568504</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="CD40L">
+  <data key="d2">3.484819276729836</data>
+  <data key="d3">3.484819276729836</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL12P40">
+  <data key="d2">3.48302994471899</data>
+  <data key="d3">3.48302994471899</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MIP1B">
+  <data key="d2">3.472250655071698</data>
+  <data key="d3">3.472250655071698</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="SDF1A">
+  <data key="d2">3.4698984286613537</data>
+  <data key="d3">3.4698984286613537</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL17F">
+  <data key="d2">3.4654648154564303</data>
+  <data key="d3">3.4654648154564303</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL18">
+  <data key="d2">3.4548236726355657</data>
+  <data key="d3">3.4548236726355657</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="EOTAXIN">
+  <data key="d2">3.454318251406646</data>
+  <data key="d3">3.454318251406646</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IP10">
+  <data key="d2">3.4487647929603793</data>
+  <data key="d3">3.4487647929603793</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="TRAIL">
+  <data key="d2">3.448268409777326</data>
+  <data key="d3">3.448268409777326</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="VEGFD">
+  <data key="d2">3.443865641783762</data>
+  <data key="d3">3.443865641783762</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL22">
+  <data key="d2">3.4429106809109173</data>
+  <data key="d3">3.4429106809109173</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="TNFA">
+  <data key="d2">3.442836241236794</data>
+  <data key="d3">3.442836241236794</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL1A">
+  <data key="d2">3.437169427754311</data>
+  <data key="d3">3.437169427754311</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="HGF">
+  <data key="d2">3.432076795432864</data>
+  <data key="d3">3.432076795432864</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL7">
+  <data key="d2">3.4302850712479502</data>
+  <data key="d3">3.4302850712479502</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="SCF">
+  <data key="d2">3.425193122887385</data>
+  <data key="d3">3.425193122887385</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IFNA">
+  <data key="d2">3.4131510924055783</data>
+  <data key="d3">3.4131510924055783</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL17A">
+  <data key="d2">3.4099242356558768</data>
+  <data key="d3">3.4099242356558768</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MIG">
+  <data key="d2">3.409822386973667</data>
+  <data key="d3">3.409822386973667</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IFNB">
+  <data key="d2">3.384117598341379</data>
+  <data key="d3">3.384117598341379</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MCSF">
+  <data key="d2">3.3618191588986504</data>
+  <data key="d3">3.3618191588986504</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL8">
+  <data key="d2">3.3407728009108677</data>
+  <data key="d3">3.3407728009108677</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL23">
+  <data key="d2">3.331085571076847</data>
+  <data key="d3">3.331085571076847</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL10">
+  <data key="d2">3.3288233470599637</data>
+  <data key="d3">3.3288233470599637</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MIP1A">
+  <data key="d2">3.311478654710353</data>
+  <data key="d3">3.311478654710353</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="FGFB">
+  <data key="d2">3.3084810138319147</data>
+  <data key="d3">3.3084810138319147</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL5">
+  <data key="d2">3.3027783114678995</data>
+  <data key="d3">3.3027783114678995</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="TGFB">
+  <data key="d2">3.292756879986277</data>
+  <data key="d3">3.292756879986277</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IFNG">
+  <data key="d2">3.2815225274873843</data>
+  <data key="d3">3.2815225274873843</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="TNFB">
+  <data key="d2">3.2778150050023784</data>
+  <data key="d3">3.2778150050023784</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="GCSF">
+  <data key="d2">3.2655541922993785</data>
+  <data key="d3">3.2655541922993785</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL4">
+  <data key="d2">3.249337558933068</data>
+  <data key="d3">3.249337558933068</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL21">
+  <data key="d2">3.248665722634628</data>
+  <data key="d3">3.248665722634628</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL27">
+  <data key="d2">3.2340001659570827</data>
+  <data key="d3">3.2340001659570827</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="GMCSF">
+  <data key="d2">3.2330276518576344</data>
+  <data key="d3">3.2330276518576344</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="GROA">
+  <data key="d2">3.224337087596699</data>
+  <data key="d3">3.224337087596699</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL2">
+  <data key="d2">3.2163946703476087</data>
+  <data key="d3">3.2163946703476087</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL12P70">
+  <data key="d2">3.2104148612294523</data>
+  <data key="d3">3.2104148612294523</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="TGFA">
+  <data key="d2">3.2091489262293376</data>
+  <data key="d3">3.2091489262293376</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="MCP3">
+  <data key="d2">3.2059047789728785</data>
+  <data key="d3">3.2059047789728785</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL9">
+  <data key="d2">3.205223419696506</data>
+  <data key="d3">3.205223419696506</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL15">
+  <data key="d2">3.198191861663968</data>
+  <data key="d3">3.198191861663968</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="LIF">
+  <data key="d2">3.196666762069566</data>
+  <data key="d3">3.196666762069566</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL6">
+  <data key="d2">3.193895615570276</data>
+  <data key="d3">3.193895615570276</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL13">
+  <data key="d2">3.188377080255795</data>
+  <data key="d3">3.188377080255795</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="NGF">
+  <data key="d2">3.185342322219584</data>
+  <data key="d3">3.185342322219584</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="FASL">
+  <data key="d2">3.151549792630578</data>
+  <data key="d3">3.151549792630578</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL1RA">
+  <data key="d2">3.0513234790951316</data>
+  <data key="d3">3.0513234790951316</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL1B">
+  <data key="d2">2.9930365042797185</data>
+  <data key="d3">2.9930365042797185</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="IL31">
+  <data key="d2">2.9139430754903604</data>
+  <data key="d3">2.9139430754903604</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Proteobacteria" target="CHEX4">
+  <data key="d2">2.879335153507296</data>
+  <data key="d3">2.879335153507296</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL12P40">
+  <data key="d2">3.516426910164188</data>
+  <data key="d3">3.516426910164188</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="PAI1">
+  <data key="d2">3.516177487022153</data>
+  <data key="d3">3.516177487022153</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="BDNF">
+  <data key="d2">3.510830328169834</data>
+  <data key="d3">3.510830328169834</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="CHEX2">
+  <data key="d2">3.5071761780489656</data>
+  <data key="d3">3.5071761780489656</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="EGF">
+  <data key="d2">3.504854222258333</data>
+  <data key="d3">3.504854222258333</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="RANTES">
+  <data key="d2">3.504426827608937</data>
+  <data key="d3">3.504426827608937</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="VCAM1">
+  <data key="d2">3.4995704552608338</data>
+  <data key="d3">3.4995704552608338</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="CHEX3">
+  <data key="d2">3.4976960402677637</data>
+  <data key="d3">3.4976960402677637</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="ENA78">
+  <data key="d2">3.4906775867077684</data>
+  <data key="d3">3.4906775867077684</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="ICAM1">
+  <data key="d2">3.4896300200864614</data>
+  <data key="d3">3.4896300200864614</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="LEPTIN">
+  <data key="d2">3.4882669568308016</data>
+  <data key="d3">3.4882669568308016</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="VEGF">
+  <data key="d2">3.4873470588177473</data>
+  <data key="d3">3.4873470588177473</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MCP1">
+  <data key="d2">3.4867720237730855</data>
+  <data key="d3">3.4867720237730855</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="CHEX1">
+  <data key="d2">3.481643528708154</data>
+  <data key="d3">3.481643528708154</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="RESISTIN">
+  <data key="d2">3.480763131371959</data>
+  <data key="d3">3.480763131371959</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="CD40L">
+  <data key="d2">3.46682099903752</data>
+  <data key="d3">3.46682099903752</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MIP1B">
+  <data key="d2">3.4631655548490192</data>
+  <data key="d3">3.4631655548490192</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="SDF1A">
+  <data key="d2">3.455578678272576</data>
+  <data key="d3">3.455578678272576</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL17F">
+  <data key="d2">3.4440817763391283</data>
+  <data key="d3">3.4440817763391283</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="PDGFBB">
+  <data key="d2">3.4428417457904232</data>
+  <data key="d3">3.4428417457904232</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IP10">
+  <data key="d2">3.4411750263520915</data>
+  <data key="d3">3.4411750263520915</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL18">
+  <data key="d2">3.439938274168916</data>
+  <data key="d3">3.439938274168916</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL1A">
+  <data key="d2">3.419890663427848</data>
+  <data key="d3">3.419890663427848</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IFNA">
+  <data key="d2">3.4174503718662947</data>
+  <data key="d3">3.4174503718662947</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL7">
+  <data key="d2">3.41322640553313</data>
+  <data key="d3">3.41322640553313</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="TRAIL">
+  <data key="d2">3.408542787767661</data>
+  <data key="d3">3.408542787767661</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="EOTAXIN">
+  <data key="d2">3.4081955983853907</data>
+  <data key="d3">3.4081955983853907</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL22">
+  <data key="d2">3.407150382116992</data>
+  <data key="d3">3.407150382116992</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL17A">
+  <data key="d2">3.3996845523515207</data>
+  <data key="d3">3.3996845523515207</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="TNFA">
+  <data key="d2">3.392471657200577</data>
+  <data key="d3">3.392471657200577</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="VEGFD">
+  <data key="d2">3.39074845075853</data>
+  <data key="d3">3.39074845075853</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="HGF">
+  <data key="d2">3.3904315553882136</data>
+  <data key="d3">3.3904315553882136</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="SCF">
+  <data key="d2">3.389850635645571</data>
+  <data key="d3">3.389850635645571</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IFNB">
+  <data key="d2">3.385900985352796</data>
+  <data key="d3">3.385900985352796</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MCSF">
+  <data key="d2">3.3826360550782444</data>
+  <data key="d3">3.3826360550782444</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MIG">
+  <data key="d2">3.379636553360308</data>
+  <data key="d3">3.379636553360308</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL8">
+  <data key="d2">3.3701580895349723</data>
+  <data key="d3">3.3701580895349723</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL10">
+  <data key="d2">3.3663309866451923</data>
+  <data key="d3">3.3663309866451923</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="FGFB">
+  <data key="d2">3.3448938652376468</data>
+  <data key="d3">3.3448938652376468</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL23">
+  <data key="d2">3.321081000299369</data>
+  <data key="d3">3.321081000299369</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MIP1A">
+  <data key="d2">3.312473612733022</data>
+  <data key="d3">3.312473612733022</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="TNFB">
+  <data key="d2">3.311799165406906</data>
+  <data key="d3">3.311799165406906</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL4">
+  <data key="d2">3.2974455511673404</data>
+  <data key="d3">3.2974455511673404</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IFNG">
+  <data key="d2">3.2936817110684857</data>
+  <data key="d3">3.2936817110684857</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="TGFB">
+  <data key="d2">3.278424980622315</data>
+  <data key="d3">3.278424980622315</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL5">
+  <data key="d2">3.2734326234481665</data>
+  <data key="d3">3.2734326234481665</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="GCSF">
+  <data key="d2">3.2649339765463306</data>
+  <data key="d3">3.2649339765463306</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="GMCSF">
+  <data key="d2">3.2504086334015834</data>
+  <data key="d3">3.2504086334015834</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL21">
+  <data key="d2">3.2483812210121576</data>
+  <data key="d3">3.2483812210121576</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL12P70">
+  <data key="d2">3.244139027489274</data>
+  <data key="d3">3.244139027489274</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="GROA">
+  <data key="d2">3.2323002978529316</data>
+  <data key="d3">3.2323002978529316</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL6">
+  <data key="d2">3.199207806814108</data>
+  <data key="d3">3.199207806814108</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL2">
+  <data key="d2">3.1956394397110923</data>
+  <data key="d3">3.1956394397110923</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL15">
+  <data key="d2">3.191454466364815</data>
+  <data key="d3">3.191454466364815</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="LIF">
+  <data key="d2">3.1906234608074353</data>
+  <data key="d3">3.1906234608074353</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="TGFA">
+  <data key="d2">3.189960571657381</data>
+  <data key="d3">3.189960571657381</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="NGF">
+  <data key="d2">3.1853339375703165</data>
+  <data key="d3">3.1853339375703165</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL9">
+  <data key="d2">3.1829781834827457</data>
+  <data key="d3">3.1829781834827457</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL27">
+  <data key="d2">3.1821398242903403</data>
+  <data key="d3">3.1821398242903403</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL13">
+  <data key="d2">3.178985667922648</data>
+  <data key="d3">3.178985667922648</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="MCP3">
+  <data key="d2">3.170430475221411</data>
+  <data key="d3">3.170430475221411</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="FASL">
+  <data key="d2">3.1068767700471653</data>
+  <data key="d3">3.1068767700471653</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL1RA">
+  <data key="d2">3.084768580492247</data>
+  <data key="d3">3.084768580492247</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL1B">
+  <data key="d2">2.964320859845354</data>
+  <data key="d3">2.964320859845354</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="CHEX4">
+  <data key="d2">2.892560560276302</data>
+  <data key="d3">2.892560560276302</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Actinobacteria" target="IL31">
+  <data key="d2">2.8857827796445115</data>
+  <data key="d3">2.8857827796445115</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="EGF">
+  <data key="d2">3.677686735738004</data>
+  <data key="d3">3.677686735738004</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="PAI1">
+  <data key="d2">3.671926859545652</data>
+  <data key="d3">3.671926859545652</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="RESISTIN">
+  <data key="d2">3.659372862959802</data>
+  <data key="d3">3.659372862959802</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="RANTES">
+  <data key="d2">3.648157517006802</data>
+  <data key="d3">3.648157517006802</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="CHEX2">
+  <data key="d2">3.64311733480549</data>
+  <data key="d3">3.64311733480549</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="BDNF">
+  <data key="d2">3.6304189307666146</data>
+  <data key="d3">3.6304189307666146</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="VEGF">
+  <data key="d2">3.6154501592064063</data>
+  <data key="d3">3.6154501592064063</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL1A">
+  <data key="d2">3.612211565403992</data>
+  <data key="d3">3.612211565403992</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="LEPTIN">
+  <data key="d2">3.608381112886012</data>
+  <data key="d3">3.608381112886012</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="CD40L">
+  <data key="d2">3.60803324297242</data>
+  <data key="d3">3.60803324297242</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="SDF1A">
+  <data key="d2">3.6019018795868742</data>
+  <data key="d3">3.6019018795868742</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MCP1">
+  <data key="d2">3.5996876199284618</data>
+  <data key="d3">3.5996876199284618</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IP10">
+  <data key="d2">3.5913278416065557</data>
+  <data key="d3">3.5913278416065557</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MIP1B">
+  <data key="d2">3.578279253012433</data>
+  <data key="d3">3.578279253012433</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="PDGFBB">
+  <data key="d2">3.5697672970063388</data>
+  <data key="d3">3.5697672970063388</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IFNA">
+  <data key="d2">3.5689142605803155</data>
+  <data key="d3">3.5689142605803155</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="ENA78">
+  <data key="d2">3.5579404337883127</data>
+  <data key="d3">3.5579404337883127</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="TRAIL">
+  <data key="d2">3.556205301739654</data>
+  <data key="d3">3.556205301739654</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL18">
+  <data key="d2">3.5496246949132804</data>
+  <data key="d3">3.5496246949132804</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL22">
+  <data key="d2">3.5447094800518</data>
+  <data key="d3">3.5447094800518</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="HGF">
+  <data key="d2">3.541413642981957</data>
+  <data key="d3">3.541413642981957</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="CHEX3">
+  <data key="d2">3.538275619053038</data>
+  <data key="d3">3.538275619053038</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL12P40">
+  <data key="d2">3.5285409232233187</data>
+  <data key="d3">3.5285409232233187</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL17F">
+  <data key="d2">3.514159599781834</data>
+  <data key="d3">3.514159599781834</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL7">
+  <data key="d2">3.5107573645808263</data>
+  <data key="d3">3.5107573645808263</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="TNFA">
+  <data key="d2">3.5105313186430904</data>
+  <data key="d3">3.5105313186430904</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL17A">
+  <data key="d2">3.5103377058777663</data>
+  <data key="d3">3.5103377058777663</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="VEGFD">
+  <data key="d2">3.4997805249322784</data>
+  <data key="d3">3.4997805249322784</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="SCF">
+  <data key="d2">3.498869794635261</data>
+  <data key="d3">3.498869794635261</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IFNB">
+  <data key="d2">3.498547043554315</data>
+  <data key="d3">3.498547043554315</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MIG">
+  <data key="d2">3.496935110629356</data>
+  <data key="d3">3.496935110629356</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="EOTAXIN">
+  <data key="d2">3.4790757963933565</data>
+  <data key="d3">3.4790757963933565</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL8">
+  <data key="d2">3.464957546044412</data>
+  <data key="d3">3.464957546044412</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL23">
+  <data key="d2">3.4601886137394016</data>
+  <data key="d3">3.4601886137394016</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL10">
+  <data key="d2">3.450551997970849</data>
+  <data key="d3">3.450551997970849</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MCSF">
+  <data key="d2">3.4351985764804556</data>
+  <data key="d3">3.4351985764804556</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="FGFB">
+  <data key="d2">3.429114030174228</data>
+  <data key="d3">3.429114030174228</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL5">
+  <data key="d2">3.421874990251131</data>
+  <data key="d3">3.421874990251131</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IFNG">
+  <data key="d2">3.406964722050366</data>
+  <data key="d3">3.406964722050366</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL27">
+  <data key="d2">3.3878996439535105</data>
+  <data key="d3">3.3878996439535105</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="GCSF">
+  <data key="d2">3.385501414770666</data>
+  <data key="d3">3.385501414770666</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="GMCSF">
+  <data key="d2">3.3663648475198973</data>
+  <data key="d3">3.3663648475198973</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL4">
+  <data key="d2">3.358278480440476</data>
+  <data key="d3">3.358278480440476</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL15">
+  <data key="d2">3.3562424009647525</data>
+  <data key="d3">3.3562424009647525</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL9">
+  <data key="d2">3.356152481017604</data>
+  <data key="d3">3.356152481017604</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="TGFA">
+  <data key="d2">3.3240908223147874</data>
+  <data key="d3">3.3240908223147874</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="TGFB">
+  <data key="d2">3.32137469129402</data>
+  <data key="d3">3.32137469129402</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL13">
+  <data key="d2">3.3033207069113963</data>
+  <data key="d3">3.3033207069113963</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="TNFB">
+  <data key="d2">3.3001466361173093</data>
+  <data key="d3">3.3001466361173093</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL21">
+  <data key="d2">3.291086200973438</data>
+  <data key="d3">3.291086200973438</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL12P70">
+  <data key="d2">3.284117591026457</data>
+  <data key="d3">3.284117591026457</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="LIF">
+  <data key="d2">3.2744112876858504</data>
+  <data key="d3">3.2744112876858504</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="NGF">
+  <data key="d2">3.2701743174506315</data>
+  <data key="d3">3.2701743174506315</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL2">
+  <data key="d2">3.2662444624544835</data>
+  <data key="d3">3.2662444624544835</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="GROA">
+  <data key="d2">3.26624057947607</data>
+  <data key="d3">3.26624057947607</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL6">
+  <data key="d2">3.259237433127852</data>
+  <data key="d3">3.259237433127852</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MCP3">
+  <data key="d2">3.2555792413231797</data>
+  <data key="d3">3.2555792413231797</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="FASL">
+  <data key="d2">3.2486506367082897</data>
+  <data key="d3">3.2486506367082897</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL1B">
+  <data key="d2">3.141999413577748</data>
+  <data key="d3">3.141999413577748</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL1RA">
+  <data key="d2">3.130648198273178</data>
+  <data key="d3">3.130648198273178</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="IL31">
+  <data key="d2">3.006461865950751</data>
+  <data key="d3">3.006461865950751</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="CHEX4">
+  <data key="d2">2.9446378996389604</data>
+  <data key="d3">2.9446378996389604</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="CHEX1">
+  <data key="d2">1.9884426410135827</data>
+  <data key="d3">2.386131169216299</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="VCAM1">
+  <data key="d2">1.9817832192189415</data>
+  <data key="d3">2.37813986306273</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="ICAM1">
+  <data key="d2">1.9630008927380889</data>
+  <data key="d3">2.3556010712857067</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Fusobacteria" target="MIP1A">
+  <data key="d2">1.8902989355491624</data>
+  <data key="d3">2.2683587226589945</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Others" target="RESISTIN">
+  <data key="d2">3.4607996110711543</data>
+  <data key="d3">3.4607996110711543</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="VCAM1">
+  <data key="d2">3.45692634170921</data>
+  <data key="d3">3.45692634170921</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="LEPTIN">
+  <data key="d2">3.4485929003652407</data>
+  <data key="d3">3.4485929003652407</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="ENA78">
+  <data key="d2">3.437402649237723</data>
+  <data key="d3">3.437402649237723</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="CHEX1">
+  <data key="d2">3.427399252405304</data>
+  <data key="d3">3.427399252405304</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="CD40L">
+  <data key="d2">3.4261534764372907</data>
+  <data key="d3">3.4261534764372907</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="CHEX2">
+  <data key="d2">3.4255675236763428</data>
+  <data key="d3">3.4255675236763428</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="PAI1">
+  <data key="d2">3.425408870118949</data>
+  <data key="d3">3.425408870118949</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="BDNF">
+  <data key="d2">3.4144170085574355</data>
+  <data key="d3">3.4144170085574355</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="CHEX3">
+  <data key="d2">3.408409873233992</data>
+  <data key="d3">3.408409873233992</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="RANTES">
+  <data key="d2">3.405933545794913</data>
+  <data key="d3">3.405933545794913</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="ICAM1">
+  <data key="d2">3.402725368142129</data>
+  <data key="d3">3.402725368142129</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL12P40">
+  <data key="d2">3.399585791179142</data>
+  <data key="d3">3.399585791179142</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="EGF">
+  <data key="d2">3.397220445193847</data>
+  <data key="d3">3.397220445193847</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="VEGF">
+  <data key="d2">3.3968058946641366</data>
+  <data key="d3">3.3968058946641366</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MCP1">
+  <data key="d2">3.382339805231484</data>
+  <data key="d3">3.382339805231484</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="PDGFBB">
+  <data key="d2">3.3746454313376755</data>
+  <data key="d3">3.3746454313376755</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL7">
+  <data key="d2">3.3718267947453464</data>
+  <data key="d3">3.3718267947453464</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IP10">
+  <data key="d2">3.365803224819048</data>
+  <data key="d3">3.365803224819048</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="SDF1A">
+  <data key="d2">3.3633971495024486</data>
+  <data key="d3">3.3633971495024486</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MIP1B">
+  <data key="d2">3.358666616311403</data>
+  <data key="d3">3.358666616311403</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL18">
+  <data key="d2">3.357878826781638</data>
+  <data key="d3">3.357878826781638</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="EOTAXIN">
+  <data key="d2">3.353021412761421</data>
+  <data key="d3">3.353021412761421</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IFNA">
+  <data key="d2">3.3454630970875803</data>
+  <data key="d3">3.3454630970875803</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL17F">
+  <data key="d2">3.339091718126599</data>
+  <data key="d3">3.339091718126599</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="VEGFD">
+  <data key="d2">3.331267668743348</data>
+  <data key="d3">3.331267668743348</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL1A">
+  <data key="d2">3.329483992695496</data>
+  <data key="d3">3.329483992695496</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL17A">
+  <data key="d2">3.327357217491697</data>
+  <data key="d3">3.327357217491697</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="TRAIL">
+  <data key="d2">3.3252803590581372</data>
+  <data key="d3">3.3252803590581372</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL22">
+  <data key="d2">3.322250834318596</data>
+  <data key="d3">3.322250834318596</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="TNFA">
+  <data key="d2">3.303679743307109</data>
+  <data key="d3">3.303679743307109</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="HGF">
+  <data key="d2">3.2928194367508175</data>
+  <data key="d3">3.2928194367508175</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MIG">
+  <data key="d2">3.2906967298668515</data>
+  <data key="d3">3.2906967298668515</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="SCF">
+  <data key="d2">3.2886444224834475</data>
+  <data key="d3">3.2886444224834475</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MCSF">
+  <data key="d2">3.2883798485090057</data>
+  <data key="d3">3.2883798485090057</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL23">
+  <data key="d2">3.285186545864642</data>
+  <data key="d3">3.285186545864642</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL8">
+  <data key="d2">3.2797180160298915</data>
+  <data key="d3">3.2797180160298915</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IFNB">
+  <data key="d2">3.2791658538665187</data>
+  <data key="d3">3.2791658538665187</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL10">
+  <data key="d2">3.2595111721282053</data>
+  <data key="d3">3.2595111721282053</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="FGFB">
+  <data key="d2">3.2288438380698974</data>
+  <data key="d3">3.2288438380698974</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IFNG">
+  <data key="d2">3.2118385901586066</data>
+  <data key="d3">3.2118385901586066</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MIP1A">
+  <data key="d2">3.192109979872157</data>
+  <data key="d3">3.192109979872157</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="TNFB">
+  <data key="d2">3.1871631322274334</data>
+  <data key="d3">3.1871631322274334</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL4">
+  <data key="d2">3.1856555213134077</data>
+  <data key="d3">3.1856555213134077</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL5">
+  <data key="d2">3.1844263444980263</data>
+  <data key="d3">3.1844263444980263</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL21">
+  <data key="d2">3.1833277049931588</data>
+  <data key="d3">3.1833277049931588</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="GCSF">
+  <data key="d2">3.1777952574593407</data>
+  <data key="d3">3.1777952574593407</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="TGFB">
+  <data key="d2">3.160642677058972</data>
+  <data key="d3">3.160642677058972</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="GMCSF">
+  <data key="d2">3.157592433325928</data>
+  <data key="d3">3.157592433325928</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="GROA">
+  <data key="d2">3.150377882753481</data>
+  <data key="d3">3.150377882753481</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL2">
+  <data key="d2">3.1375454444874693</data>
+  <data key="d3">3.1375454444874693</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL15">
+  <data key="d2">3.1298908260698832</data>
+  <data key="d3">3.1298908260698832</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL27">
+  <data key="d2">3.1244203080501483</data>
+  <data key="d3">3.1244203080501483</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL9">
+  <data key="d2">3.123335564343917</data>
+  <data key="d3">3.123335564343917</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL6">
+  <data key="d2">3.114547306189521</data>
+  <data key="d3">3.114547306189521</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="TGFA">
+  <data key="d2">3.112072843811309</data>
+  <data key="d3">3.112072843811309</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="NGF">
+  <data key="d2">3.111376256071518</data>
+  <data key="d3">3.111376256071518</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="LIF">
+  <data key="d2">3.10335402408122</data>
+  <data key="d3">3.10335402408122</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL12P70">
+  <data key="d2">3.102195722300856</data>
+  <data key="d3">3.102195722300856</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL13">
+  <data key="d2">3.0943416718001595</data>
+  <data key="d3">3.0943416718001595</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="MCP3">
+  <data key="d2">3.0920607567060614</data>
+  <data key="d3">3.0920607567060614</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="FASL">
+  <data key="d2">3.053822773524785</data>
+  <data key="d3">3.053822773524785</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL1RA">
+  <data key="d2">2.985523357188788</data>
+  <data key="d3">2.985523357188788</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL1B">
+  <data key="d2">2.9340922581373476</data>
+  <data key="d3">2.9340922581373476</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="IL31">
+  <data key="d2">2.8259721752304214</data>
+  <data key="d3">2.8259721752304214</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Others" target="CHEX4">
+  <data key="d2">2.8130017165197128</data>
+  <data key="d3">2.8130017165197128</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="ENA78">
+  <data key="d2">3.49005874218505</data>
+  <data key="d3">3.49005874218505</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="RESISTIN">
+  <data key="d2">3.4759517849602797</data>
+  <data key="d3">3.4759517849602797</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MCP1">
+  <data key="d2">3.4634357312047332</data>
+  <data key="d3">3.4634357312047332</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="CD40L">
+  <data key="d2">3.4612008992249863</data>
+  <data key="d3">3.4612008992249863</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="BDNF">
+  <data key="d2">3.458257491171034</data>
+  <data key="d3">3.458257491171034</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="CHEX1">
+  <data key="d2">3.4484449953039187</data>
+  <data key="d3">3.4484449953039187</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL12P40">
+  <data key="d2">3.443264706212455</data>
+  <data key="d3">3.443264706212455</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="LEPTIN">
+  <data key="d2">3.4429034700616628</data>
+  <data key="d3">3.4429034700616628</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="CHEX3">
+  <data key="d2">3.437407059575594</data>
+  <data key="d3">3.437407059575594</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="PAI1">
+  <data key="d2">3.418873709205065</data>
+  <data key="d3">3.418873709205065</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="CHEX2">
+  <data key="d2">3.417909463856924</data>
+  <data key="d3">3.417909463856924</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="PDGFBB">
+  <data key="d2">3.4144901497994327</data>
+  <data key="d3">3.4144901497994327</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IP10">
+  <data key="d2">3.4141665937694174</data>
+  <data key="d3">3.4141665937694174</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="RANTES">
+  <data key="d2">3.413589262993727</data>
+  <data key="d3">3.413589262993727</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL22">
+  <data key="d2">3.400981590826094</data>
+  <data key="d3">3.400981590826094</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL7">
+  <data key="d2">3.39466005684648</data>
+  <data key="d3">3.39466005684648</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="EOTAXIN">
+  <data key="d2">3.391029565477576</data>
+  <data key="d3">3.391029565477576</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="ICAM1">
+  <data key="d2">3.3876076250181923</data>
+  <data key="d3">3.3876076250181923</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL17A">
+  <data key="d2">3.361072649351314</data>
+  <data key="d3">3.361072649351314</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="TNFA">
+  <data key="d2">3.3583437858921252</data>
+  <data key="d3">3.3583437858921252</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="SDF1A">
+  <data key="d2">3.3476246268531784</data>
+  <data key="d3">3.3476246268531784</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="HGF">
+  <data key="d2">3.340763578826856</data>
+  <data key="d3">3.340763578826856</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IFNA">
+  <data key="d2">3.3332135275322567</data>
+  <data key="d3">3.3332135275322567</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="VEGFD">
+  <data key="d2">3.3303416217487065</data>
+  <data key="d3">3.3303416217487065</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MIG">
+  <data key="d2">3.3270231071311476</data>
+  <data key="d3">3.3270231071311476</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IFNB">
+  <data key="d2">3.3264821341596593</data>
+  <data key="d3">3.3264821341596593</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="TRAIL">
+  <data key="d2">3.3244264599476887</data>
+  <data key="d3">3.3244264599476887</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL1A">
+  <data key="d2">3.303244148111834</data>
+  <data key="d3">3.303244148111834</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="SCF">
+  <data key="d2">3.299613353428863</data>
+  <data key="d3">3.299613353428863</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL8">
+  <data key="d2">3.294657788252998</data>
+  <data key="d3">3.294657788252998</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL23">
+  <data key="d2">3.256641083348159</data>
+  <data key="d3">3.256641083348159</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="GCSF">
+  <data key="d2">3.2558635602567847</data>
+  <data key="d3">3.2558635602567847</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MIP1A">
+  <data key="d2">3.2499004997475556</data>
+  <data key="d3">3.2499004997475556</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MCSF">
+  <data key="d2">3.2406610160969644</data>
+  <data key="d3">3.2406610160969644</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL10">
+  <data key="d2">3.2381737118659877</data>
+  <data key="d3">3.2381737118659877</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="FGFB">
+  <data key="d2">3.222784378483058</data>
+  <data key="d3">3.222784378483058</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL5">
+  <data key="d2">3.221359317914717</data>
+  <data key="d3">3.221359317914717</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="TNFB">
+  <data key="d2">3.217017691632806</data>
+  <data key="d3">3.217017691632806</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="TGFB">
+  <data key="d2">3.2168134772072983</data>
+  <data key="d3">3.2168134772072983</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="GROA">
+  <data key="d2">3.211391623486135</data>
+  <data key="d3">3.211391623486135</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IFNG">
+  <data key="d2">3.210262942898143</data>
+  <data key="d3">3.210262942898143</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MCP3">
+  <data key="d2">3.189181435774102</data>
+  <data key="d3">3.189181435774102</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="GMCSF">
+  <data key="d2">3.172154921370995</data>
+  <data key="d3">3.172154921370995</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL9">
+  <data key="d2">3.1713216052630244</data>
+  <data key="d3">3.1713216052630244</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL15">
+  <data key="d2">3.152374128547245</data>
+  <data key="d3">3.152374128547245</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL6">
+  <data key="d2">3.151240759603275</data>
+  <data key="d3">3.151240759603275</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL12P70">
+  <data key="d2">3.14124897200206</data>
+  <data key="d3">3.14124897200206</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL4">
+  <data key="d2">3.1379406798024037</data>
+  <data key="d3">3.1379406798024037</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="NGF">
+  <data key="d2">3.123689777159195</data>
+  <data key="d3">3.123689777159195</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="TGFA">
+  <data key="d2">3.120832042037997</data>
+  <data key="d3">3.120832042037997</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL2">
+  <data key="d2">3.1182803750837778</data>
+  <data key="d3">3.1182803750837778</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="LIF">
+  <data key="d2">3.106382117078211</data>
+  <data key="d3">3.106382117078211</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL27">
+  <data key="d2">3.10141926206895</data>
+  <data key="d3">3.10141926206895</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL13">
+  <data key="d2">3.0976795362307668</data>
+  <data key="d3">3.0976795362307668</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="FASL">
+  <data key="d2">3.0492790673709393</data>
+  <data key="d3">3.0492790673709393</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL1B">
+  <data key="d2">2.8643605216651866</data>
+  <data key="d3">2.8643605216651866</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="CHEX4">
+  <data key="d2">2.8601130692722108</data>
+  <data key="d3">2.8601130692722108</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL31">
+  <data key="d2">2.8248066861072747</data>
+  <data key="d3">2.8248066861072747</data>
+  <data key="d4">mutual_information</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="EGF">
+  <data key="d2">1.920051511200412</data>
+  <data key="d3">2.3040618134404944</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="VCAM1">
+  <data key="d2">1.913674489723633</data>
+  <data key="d3">2.29640938766836</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="VEGF">
+  <data key="d2">1.8907881494146863</data>
+  <data key="d3">2.2689457792976233</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL18">
+  <data key="d2">1.8907267197575324</data>
+  <data key="d3">2.268872063709039</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL17F">
+  <data key="d2">1.85580901461882</data>
+  <data key="d3">2.2269708175425835</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="MIP1B">
+  <data key="d2">1.8430442816589605</data>
+  <data key="d3">2.2116531379907527</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL21">
+  <data key="d2">1.7717424975084335</data>
+  <data key="d3">2.1260909970101203</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+<edge source="microbe_Verrucomicrobia" target="IL1RA">
+  <data key="d2">1.652050201554868</data>
+  <data key="d3">1.9824602418658417</data>
+  <data key="d4">mutual_information,differential</data>
+</edge>
+</graph></graphml>

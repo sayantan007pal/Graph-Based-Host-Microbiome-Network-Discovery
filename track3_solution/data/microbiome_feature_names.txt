@@ -1,0 +1,7 @@
+microbe_Firmicutes
+microbe_Bacteroidetes
+microbe_Proteobacteria
+microbe_Actinobacteria
+microbe_Fusobacteria
+microbe_Others
+microbe_Verrucomicrobia

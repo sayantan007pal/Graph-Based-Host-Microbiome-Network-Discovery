@@ -1,0 +1,21 @@
+# Track 3: Graph-Based Host–Microbiome Network Discovery
+# Python Dependencies
+
+# Core data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Scientific computing & statistics
+scipy>=1.10.0
+scikit-learn>=1.2.0
+
+# Graph analysis
+networkx>=3.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Optional (for future GNN implementation)
+# torch>=2.0.0
+# torch-geometric>=2.3.0

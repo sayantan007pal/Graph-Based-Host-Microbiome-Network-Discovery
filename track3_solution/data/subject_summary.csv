@@ -1,0 +1,65 @@
+SubjectID,num_samples,body_sites_sampled,FPG_class,Gender,BMI,Adj.age,insulin_resistant
+Subject_AKYEUI,5,"Mouth, Nasal, Stool",Prediabetes,F,23.31,52.94,1.0
+Subject_ASRHSH,38,"Mouth, Nasal, Skin, Stool",Prediabetes,M,24.01,44.41,0.0
+Subject_AYZFWN,6,"Nasal, Skin, Stool",Normal,F,30.61,56.22,
+Subject_BCUNIB,7,"Mouth, Nasal, Skin, Stool",Prediabetes,F,40.83,41.65,
+Subject_BHBZKM,24,"Mouth, Nasal, Skin, Stool",Normal,M,26.71,45.43,1.0
+Subject_BLGVHV,7,"Mouth, Nasal, Skin",Prediabetes,F,37.42,48.86,1.0
+Subject_BMXKZD,32,"Mouth, Nasal, Skin, Stool",Normal,M,27.59,58.19,1.0
+Subject_CBVHYJ,3,"Nasal, Skin, Stool",Normal,F,25.26,46.04,
+Subject_CHDMIO,126,"Mouth, Nasal, Skin, Stool",Normal,F,30.18,67.47,0.0
+Subject_CYBDEU,32,"Mouth, Nasal, Skin, Stool",Normal,F,23.45,40.97,
+Subject_DDXREI,20,"Mouth, Nasal, Skin, Stool",Normal,F,19.1,39.39,
+Subject_EIEHXR,67,"Mouth, Nasal, Skin, Stool",Prediabetes,M,27.33,54.74,0.0
+Subject_FNAFXK,22,"Mouth, Nasal, Skin, Stool",Normal,M,24.99,54.02,0.0
+Subject_FOMIUW,54,"Mouth, Nasal, Skin, Stool",Normal,M,23.82,59.25,0.0
+Subject_FSIBDT,72,"Mouth, Nasal, Skin, Stool",Normal,F,30.59,61.95,1.0
+Subject_FXORWN,19,"Mouth, Nasal, Skin, Stool",Normal,F,29.41,65.41,0.0
+Subject_GVWKHI,18,"Mouth, Nasal, Skin, Stool",Prediabetes,M,37.38,68.86,
+Subject_HBHSCC,81,"Mouth, Nasal, Skin, Stool",Normal,F,27.04,60.6,1.0
+Subject_HIFZWD,79,"Mouth, Nasal, Skin, Stool",Normal,M,34.15,60.71,1.0
+Subject_IBWNAQ,36,"Mouth, Nasal, Skin, Stool",Prediabetes,F,28.89,57.72,1.0
+Subject_ICGSWK,29,"Mouth, Nasal, Skin, Stool",Normal,M,26.0,60.18,1.0
+Subject_IQTNGR,20,"Mouth, Nasal, Skin, Stool",Normal,F,30.79,62.92,1.0
+Subject_JTGWKG,14,"Mouth, Nasal, Skin, Stool",Prediabetes,M,25.2,52.46,1.0
+Subject_KIEGYK,1,Nasal,Prediabetes,M,23.22,49.18,
+Subject_KYCAOT,4,"Mouth, Nasal, Skin, Stool",Normal,M,29.47,61.94,1.0
+Subject_LJZHHA,19,"Mouth, Nasal, Skin, Stool",Normal,F,26.86,50.9,0.0
+Subject_MBPHGO,47,"Mouth, Nasal, Skin, Stool",Normal,M,29.31,51.13,1.0
+Subject_MEVUJO,15,"Mouth, Nasal, Skin, Stool",Prediabetes,M,24.76,69.79,
+Subject_MLHEQP,40,"Mouth, Nasal, Skin, Stool",Normal,F,29.83,60.19,
+Subject_MMTOQI,80,"Mouth, Nasal, Skin, Stool",Prediabetes,F,26.47,43.99,
+Subject_MVULOQ,17,"Mouth, Nasal, Skin, Stool",Normal,M,28.63,55.86,1.0
+Subject_NFIOHC,8,"Mouth, Nasal, Skin",Normal,M,24.05,32.33,
+Subject_NHOSIZ,23,"Mouth, Nasal, Skin, Stool",Normal,M,27.06,61.17,
+Subject_NPPGMB,25,"Mouth, Nasal, Skin, Stool",Normal,M,23.4,29.18,
+Subject_OZRDBU,22,"Mouth, Nasal, Skin, Stool",Normal,M,26.85,71.56,
+Subject_PADLZJ,16,"Mouth, Nasal, Skin, Stool",Prediabetes,F,20.25,31.37,
+Subject_PZNGDD,52,"Mouth, Nasal, Skin, Stool",Normal,M,28.68,57.04,1.0
+Subject_QCFCTC,11,"Mouth, Nasal, Skin, Stool",Normal,F,27.91,48.32,0.0
+Subject_RACYHF,21,"Mouth, Nasal, Skin, Stool",Normal,F,26.04,69.44,
+Subject_RHVKYY,14,"Mouth, Nasal, Skin, Stool",Normal,F,31.28,54.16,0.0
+Subject_RIXSNS,20,"Mouth, Nasal, Skin, Stool",Normal,M,22.51,38.8,0.0
+Subject_RJVDEI,12,"Mouth, Nasal, Skin, Stool",Prediabetes,F,38.9,53.68,1.0
+Subject_SPQQFB,19,"Mouth, Nasal, Skin, Stool",Normal,M,21.71,50.19,
+Subject_STBTCN,62,"Mouth, Nasal, Skin, Stool",Normal,M,22.13,75.23,
+Subject_TGELYF,3,"Mouth, Nasal, Skin",Normal,F,29.49,53.72,
+Subject_TQDMSG,24,"Mouth, Nasal, Skin, Stool",Normal,F,26.94,50.02,0.0
+Subject_TUFRXH,32,"Mouth, Nasal, Skin, Stool",Normal,M,26.44,33.79,
+Subject_UDAXIH,197,"Mouth, Nasal, Skin, Stool",Diabetes,M,21.47,59.48,0.0
+Subject_ULFLLG,53,"Mouth, Nasal, Skin, Stool",Normal,M,33.32,66.81,0.0
+Subject_VGLNCV,42,"Mouth, Nasal, Skin, Stool",Normal,F,31.24,58.65,1.0
+Subject_VGMKIC,38,"Mouth, Nasal, Skin, Stool",Normal,M,29.53,67.9,0.0
+Subject_VHMDSH,7,"Mouth, Nasal, Skin, Stool",Prediabetes,M,32.19,73.4,
+Subject_VNLNNO,3,"Mouth, Nasal, Skin",Prediabetes,M,26.17,50.53,
+Subject_VRKADI,69,"Mouth, Nasal, Skin, Stool",Normal,M,32.94,62.88,1.0
+Subject_VSSQKI,20,"Mouth, Nasal, Skin, Stool",Prediabetes,M,24.07,63.04,1.0
+Subject_XBVUUD,17,"Mouth, Nasal, Skin, Stool",Prediabetes,M,25.19,60.5,0.0
+Subject_XEHFZZ,17,"Mouth, Nasal, Skin, Stool",Normal,F,24.44,52.33,0.0
+Subject_XPCYRY,11,"Mouth, Nasal, Skin, Stool",Normal,F,31.41,63.26,1.0
+Subject_XSSPHZ,25,"Mouth, Nasal, Skin, Stool",Normal,F,32.59,50.7,1.0
+Subject_XXIQYF,32,"Mouth, Nasal, Skin, Stool",Normal,F,33.33,60.34,0.0
+Subject_YXWGWJ,34,"Mouth, Nasal, Skin, Stool",Normal,M,28.4,67.09,1.0
+Subject_ZNZVXZ,2,"Mouth, Nasal",Normal,F,25.91,59.12,0.0
+Subject_ZRVWPE,7,"Mouth, Nasal, Skin, Stool",Normal,F,29.41,44.0,1.0
+Subject_ZRVXXX,10,"Mouth, Nasal, Skin, Stool",Normal,F,28.24,49.69,0.0
