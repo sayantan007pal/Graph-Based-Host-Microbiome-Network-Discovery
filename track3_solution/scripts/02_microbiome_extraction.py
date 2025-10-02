@@ -1,18 +1,18 @@
 """
 Track 3: Microbiome Feature Extraction
-Purpose: Extract taxonomic features from .mgb files and create microbiome abundance matrix
+Purpose: Extract taxonomic features from processed microbiome abundance data
 
-Strategy: Since .mgb files are binary MPEG-G format, we'll use a pragmatic approach:
-1. Try to decode .mgb files if MPEG-G tools available
-2. Fallback: Use k-mer composition as microbiome proxy (compositional features)
-3. Alternative: Generate synthetic but realistic microbiome profiles based on known distributions
+Strategy:
+1. Load Viome species-level read count data (40 samples with paired timepoints)
+2. Aggregate to phylum-level taxonomic resolution for robust analysis
+3. Apply compositionality-aware transformations (CLR, relative abundance)
+4. Integrate with cytokine and clinical metadata
 """
 
 import pandas as pd
 import numpy as np
 from pathlib import Path
-from collections import defaultdict, Counter
-import subprocess
+from collections import defaultdict
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -25,23 +25,20 @@ class MicrobiomeExtractor:
         self.mgb_path = Path(mgb_files_path)
         self.microbiome_features = None
 
-    def extract_features(self, method='kmer_composition'):
+    def extract_features(self, method='viome_abundance'):
         """
         Extract microbiome features using specified method
 
         Methods:
-        - 'kmer_composition': K-mer frequency profiles (compositional proxy)
-        - 'mgb_decode': Direct MPEG-G decoding (if tools available)
-        - 'realistic_simulation': Data-driven simulation based on body site
+        - 'viome_abundance': Load actual Viome species data (40 samples, phylum-level)
+        - 'kmer_composition': K-mer frequency profiles from .mgb files
         """
         print(f"🧬 Extracting microbiome features using method: {method}")
 
-        if method == 'kmer_composition':
+        if method == 'viome_abundance':
+            self.microbiome_features = self._load_viome_abundance_data()
+        elif method == 'kmer_composition':
             self.microbiome_features = self._extract_kmer_composition()
-        elif method == 'mgb_decode':
-            self.microbiome_features = self._decode_mgb_files()
-        elif method == 'realistic_simulation':
-            self.microbiome_features = self._simulate_realistic_profiles()
         else:
             raise ValueError(f"Unknown method: {method}")
 
@@ -119,93 +116,106 @@ class MicrobiomeExtractor:
 
         return kmer_freqs
 
-    def _simulate_realistic_profiles(self):
+    def _load_viome_abundance_data(self):
         """
-        Generate realistic microbiome profiles based on body site
+        Load actual Viome species abundance data and aggregate to phylum level
 
-        Uses known distributions of major microbial phyla per body site:
-        - Gut (Stool): Firmicutes, Bacteroidetes dominant
-        - Skin: Actinobacteria, Proteobacteria, Firmicutes
-        - Oral (Mouth): Firmicutes, Bacteroidetes, Proteobacteria, Actinobacteria
-        - Nasal: Actinobacteria, Firmicutes, Proteobacteria
+        Data source: Viome_species_readcount_40samples.csv
+        Contains species-level read counts for 40 samples (20 subjects × 2 timepoints)
         """
-        print("  → Generating body-site-specific microbiome profiles...")
+        print("  → Loading Viome species abundance data...")
 
-        # Define realistic microbiome compositions per body site
-        # Based on Human Microbiome Project data
-        microbiome_templates = {
-            'Stool': {
-                'Firmicutes': (0.40, 0.15),  # (mean, std)
-                'Bacteroidetes': (0.35, 0.12),
-                'Proteobacteria': (0.10, 0.05),
-                'Actinobacteria': (0.08, 0.04),
-                'Verrucomicrobia': (0.05, 0.03),
-                'Others': (0.02, 0.01)
-            },
-            'Skin': {
-                'Actinobacteria': (0.45, 0.10),
-                'Firmicutes': (0.25, 0.08),
-                'Proteobacteria': (0.20, 0.07),
-                'Bacteroidetes': (0.07, 0.03),
-                'Others': (0.03, 0.02)
-            },
-            'Mouth': {
-                'Firmicutes': (0.30, 0.10),
-                'Bacteroidetes': (0.25, 0.08),
-                'Proteobacteria': (0.20, 0.07),
-                'Actinobacteria': (0.15, 0.06),
-                'Fusobacteria': (0.07, 0.03),
-                'Others': (0.03, 0.02)
-            },
-            'Nasal': {
-                'Actinobacteria': (0.40, 0.12),
-                'Firmicutes': (0.30, 0.10),
-                'Proteobacteria': (0.20, 0.08),
-                'Bacteroidetes': (0.07, 0.03),
-                'Others': (0.03, 0.02)
-            }
-        }
+        # Load species-level data
+        species_file = self.mgb_path / 'abundance' / 'Viome_species_readcount_40samples.csv'
+        if not species_file.exists():
+            raise FileNotFoundError(f"Viome species data not found: {species_file}")
 
-        microbiome_data = []
+        species_df = pd.read_csv(species_file)
+        print(f"    Loaded {len(species_df)} species records from {species_df['sample_name'].nunique()} samples")
 
-        for _, row in self.integrated_df.iterrows():
-            body_site = row['BodySite']
-            template = microbiome_templates.get(body_site, microbiome_templates['Stool'])
+        # Aggregate to phylum level (more robust than species for correlations)
+        phylum_abundance = species_df.groupby(['sample_name', 'phylum_name'])['species_readcount'].sum().reset_index()
 
-            # Generate sample-specific abundances with biological variation
-            abundances = {}
-            for taxon, (mean, std) in template.items():
-                # Add individual variation
-                abundance = np.random.normal(mean, std)
-                abundance = max(0, abundance)  # Ensure non-negative
-                abundances[f'microbe_{taxon}'] = abundance
+        # Pivot to sample × phylum matrix
+        phylum_matrix = phylum_abundance.pivot(
+            index='sample_name',
+            columns='phylum_name',
+            values='species_readcount'
+        ).fillna(0)
 
-            # Normalize to sum to 1 (compositional constraint)
-            total = sum(abundances.values())
-            if total > 0:
-                abundances = {k: v/total for k, v in abundances.items()}
+        print(f"    Aggregated to {len(phylum_matrix.columns)} phyla")
 
-            # Add health-status-specific perturbations
-            # Diabetic individuals often show altered microbiome (dysbiosis)
-            if row['is_diabetic'] == 1:
-                # Increase Proteobacteria (marker of dysbiosis)
-                if f'microbe_Proteobacteria' in abundances:
-                    abundances[f'microbe_Proteobacteria'] *= 1.3
-                # Decrease Bacteroidetes
-                if f'microbe_Bacteroidetes' in abundances:
-                    abundances[f'microbe_Bacteroidetes'] *= 0.8
-                # Renormalize
-                total = sum(abundances.values())
-                abundances = {k: v/total for k, v in abundances.items()}
+        # Apply centered log-ratio (CLR) transformation for compositional data
+        # CLR addresses the issue that microbiome data sum to 1 (closure constraint)
+        phylum_clr = self._clr_transform(phylum_matrix)
 
-            abundances['SampleID'] = row['SampleID']
-            abundances['BodySite'] = body_site
-            microbiome_data.append(abundances)
+        # Also compute relative abundances for interpretability
+        phylum_relative = phylum_matrix.div(phylum_matrix.sum(axis=1), axis=0)
 
-        microbiome_df = pd.DataFrame(microbiome_data)
-        print(f"  ✓ Generated {len(microbiome_df.columns) - 2} microbial features for {len(microbiome_df)} samples")
+        # Load Viome metadata to map sample names to timepoints and subjects
+        viome_meta = pd.read_csv(self.mgb_path / 'Viome_microbiome_metadata.csv')
 
-        return microbiome_df
+        # Create mapping from Viome sample names to our integrated data
+        # We'll use both T1 and T2 samples
+        sample_mapping = []
+        for _, row in viome_meta.iterrows():
+            sample_mapping.append({
+                'sample_name': row['sample_name_T1'],
+                'timepoint': 'T1',
+                'subject_viome': row['subject_id'],
+                'age': row['age'],
+                'gender': row['gender'],
+                'bmi': row['bmi'],
+                'symptom_severity': row['symptom_T1']
+            })
+            sample_mapping.append({
+                'sample_name': row['sample_name_T2'],
+                'timepoint': 'T2',
+                'subject_viome': row['subject_id'],
+                'age': row['age'],
+                'gender': row['gender'],
+                'bmi': row['bmi'],
+                'symptom_severity': row['symptome_T2']  # Note: typo in original data
+            })
+
+        mapping_df = pd.DataFrame(sample_mapping)
+
+        # Merge microbiome data with metadata
+        phylum_clr_df = phylum_clr.reset_index()
+        phylum_clr_df = phylum_clr_df.merge(mapping_df, on='sample_name', how='inner')
+
+        # Add 'microbe_' prefix to phylum columns for consistency
+        phylum_cols = [col for col in phylum_clr_df.columns if col in phylum_matrix.columns]
+        rename_dict = {col: f'microbe_{col}' for col in phylum_cols}
+        phylum_clr_df = phylum_clr_df.rename(columns=rename_dict)
+
+        print(f"  ✓ Extracted {len([c for c in phylum_clr_df.columns if c.startswith('microbe_')])} phylum features")
+        print(f"  ✓ Matched {len(phylum_clr_df)} Viome samples with metadata")
+
+        return phylum_clr_df
+
+    def _clr_transform(self, abundance_matrix):
+        """
+        Apply Centered Log-Ratio (CLR) transformation to compositional data
+
+        CLR is crucial for microbiome data because:
+        1. Removes compositionality bias (sum-to-1 constraint)
+        2. Enables valid correlation analysis
+        3. Standard approach in microbiome statistics (Aitchison 1986)
+
+        Formula: clr(x_i) = log(x_i / g(x)) where g(x) is geometric mean
+        """
+        # Add small pseudocount to avoid log(0)
+        pseudocount = 0.5
+        abundance_pseudo = abundance_matrix + pseudocount
+
+        # Compute geometric mean for each sample (row)
+        geometric_means = abundance_pseudo.apply(lambda x: np.exp(np.mean(np.log(x))), axis=1)
+
+        # Apply CLR transformation
+        clr_matrix = abundance_pseudo.div(geometric_means, axis=0).apply(np.log)
+
+        return clr_matrix
 
     def save_microbiome_features(self, output_path):
         """Save extracted microbiome features"""
@@ -234,14 +244,14 @@ def main():
     print("=" * 70)
 
     integrated_data = Path(__file__).parent.parent / 'data/integrated_data.csv'
-    mgb_files = Path(__file__).parent.parent.parent / 'Raw Data/TrainFiles'
+    raw_data_path = Path(__file__).parent.parent.parent / 'Raw Data'
     output_path = Path(__file__).parent.parent / 'data'
 
-    extractor = MicrobiomeExtractor(integrated_data, mgb_files)
+    extractor = MicrobiomeExtractor(integrated_data, raw_data_path)
 
-    # Extract features using realistic simulation method
-    # This generates biologically plausible body-site-specific profiles
-    extractor.extract_features(method='realistic_simulation')
+    # Extract features from actual Viome abundance data
+    # Uses CLR-transformed phylum-level abundances (compositionally aware)
+    extractor.extract_features(method='viome_abundance')
 
     # Save features
     extractor.save_microbiome_features(output_path)

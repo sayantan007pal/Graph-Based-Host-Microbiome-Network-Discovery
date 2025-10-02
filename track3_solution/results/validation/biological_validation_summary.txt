@@ -1,0 +1,63 @@
+================================================================================
+BIOLOGICAL VALIDATION SUMMARY
+================================================================================
+
+Total edges validated: 462
+Edges with pathway support: 17 (3.7%)
+Edges with literature support: 13 (2.8%)
+Mean plausibility score: 0.224
+
+================================================================================
+TOP VALIDATED EDGES
+================================================================================
+
+microbe_Proteobacteria → MCP1
+  Plausibility: 1.000
+  Pathways: Lipopolysaccharide biosynthesis
+  Literature: supported
+
+microbe_Proteobacteria → TNFA
+  Plausibility: 1.000
+  Pathways: Lipopolysaccharide biosynthesis; Flagellar assembly
+  Literature: supported
+
+microbe_Firmicutes → IL22
+  Plausibility: 1.000
+  Pathways: Butanoate metabolism (SCFAs)
+  Literature: supported
+
+microbe_Bacteroidetes → IL10
+  Plausibility: 1.000
+  Pathways: Butanoate metabolism (SCFAs); beta-Alanine metabolism
+  Literature: supported
+
+microbe_Bacteroidetes → TGFB
+  Plausibility: 1.000
+  Pathways: Butanoate metabolism (SCFAs); beta-Alanine metabolism
+  Literature: supported
+
+microbe_Proteobacteria → IL6
+  Plausibility: 1.000
+  Pathways: Lipopolysaccharide biosynthesis; Flagellar assembly
+  Literature: supported
+
+microbe_Proteobacteria → IL1B
+  Plausibility: 1.000
+  Pathways: Lipopolysaccharide biosynthesis
+  Literature: supported
+
+microbe_Actinobacteria → IL1B
+  Plausibility: 1.000
+  Pathways: Peptidoglycan biosynthesis
+  Literature: supported
+
+microbe_Firmicutes → VEGF
+  Plausibility: 0.700
+  Pathways: None
+  Literature: supported
+
+microbe_Bacteroidetes → BDNF
+  Plausibility: 0.700
+  Pathways: None
+  Literature: supported
+
