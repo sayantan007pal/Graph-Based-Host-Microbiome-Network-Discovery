@@ -1,6 +1,6 @@
 """
 Track 3: Data Integration Pipeline
-Author: Award-winning submission
+Author: Sayantan Pal
 Purpose: Merge microbiome, cytokine, and clinical metadata for graph construction
 """
 

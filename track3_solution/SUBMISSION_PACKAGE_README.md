@@ -218,7 +218,6 @@ pip install pandas numpy scipy scikit-learn statsmodels matplotlib seaborn netwo
 This submission was prepared for the **MPEG-G: Decoding the Dialogue Challenge** (Track 3: Graph-Based Host–Microbiome Network Discovery).
 
 **Analysis Date:** January 2025
-
 For questions about methodology, results, or code implementation, please refer to:
 1. **TRACK3_REPORT_UPDATED.md** (Section 1: Methodology)
 2. **IMPLEMENTATION_SUMMARY.md** (Technical details)

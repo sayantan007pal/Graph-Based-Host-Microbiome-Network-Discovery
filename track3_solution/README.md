@@ -81,6 +81,9 @@ python scripts/03_edge_inference.py
 
 # Step 4: Graph construction & visualization (15 seconds)
 python scripts/04_graph_construction.py
+
+#Step 5:Validate inferred edges against known biological pathways and literature
+track3_solution/scripts/05_biological_validation.py
 ```
 
 **Total runtime: ~65 seconds** (on MacBook Pro M1, 16GB RAM)
@@ -339,7 +342,7 @@ See `requirements.txt` for exact versions.
 
 For questions or issues:
 - Open an issue on GitHub
-- Email: [submission contact]
+- Email: sayantanpal100@gmail.com
 
 ---
 
